@@ -1,0 +1,57 @@
+.faculty-page {
+  padding: 40px 60px;
+  background-color: #f7f9fc;
+  min-height: 100vh;
+}
+
+.faculty-page h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.faculty-page p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.faculty-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  justify-content: center;
+}
+
+.faculty-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.faculty-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.faculty-card h3 {
+  font-size: 1.3rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.faculty-card p {
+  color: #555;
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .faculty-page {
+    padding: 30px 20px;
+  }
+}
